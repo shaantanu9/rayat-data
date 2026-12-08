@@ -1,0 +1,32 @@
+{
+ "schema": "village.player/1",
+ "id": 33876955,
+ "login": "shaantanu9",
+ "joined": "2026-12-08",
+ "plot": {
+  "u": -124.88,
+  "w": 2.07,
+  "rot": 2.284,
+  "n": 2135
+ },
+ "job": "woodcutter",
+ "coins": 5,
+ "xp": 0,
+ "rank": 0,
+ "houseLevel": 0,
+ "toolLevel": 0,
+ "costume": {
+  "outfit": "angarkha",
+  "top": "#2e3f6e",
+  "lower": "#efe6d2",
+  "head": "none",
+  "headColor": "#3e6b3a",
+  "shawl": false
+ },
+ "wonDays": 0,
+ "streak": 1,
+ "best": 1,
+ "lastDay": "2026-12-08",
+ "savedAt": "2026-12-08T10:57:03.115Z",
+ "points": 10
+}
