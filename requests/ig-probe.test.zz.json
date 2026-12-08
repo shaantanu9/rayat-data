@@ -1,0 +1,12 @@
+{
+ "schema": "village.request/1",
+ "net": "ig",
+ "handle": "probe.test.zz",
+ "job": "farmer",
+ "costume": null,
+ "code": "3314",
+ "rid": "f3c62b179f6622af12",
+ "photoOk": false,
+ "state": "pending",
+ "at": "2026-12-08T17:32:56.348Z"
+}
