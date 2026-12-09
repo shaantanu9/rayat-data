@@ -12,10 +12,10 @@
   "n": 2137
  },
  "job": "farmer",
- "coins": 30,
- "xp": 75,
+ "coins": 40,
+ "xp": 93,
  "rank": 1,
- "houseLevel": 1,
+ "houseLevel": 2,
  "toolLevel": 0,
  "costume": {
   "outfit": "kurta",
@@ -31,6 +31,6 @@
  "lastDay": "2026-12-09",
  "state": "alive",
  "movedIn": true,
- "savedAt": "2026-12-09T05:10:41.036Z",
- "points": 335
+ "savedAt": "2026-12-09T05:11:43.573Z",
+ "points": 453
 }
