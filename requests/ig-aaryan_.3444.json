@@ -1,0 +1,19 @@
+{
+ "schema": "village.request/1",
+ "net": "ig",
+ "handle": "aaryan_.3444",
+ "job": "farmer",
+ "costume": {
+  "outfit": "kurta",
+  "top": "#6b2430",
+  "lower": "#e2d6bb",
+  "head": "pheta",
+  "headColor": "#efe6d2",
+  "shawl": true
+ },
+ "code": "4161",
+ "rid": "7d6b2dc3158a45c480",
+ "photoOk": false,
+ "state": "pending",
+ "at": "2026-12-09T00:08:09.089Z"
+}
