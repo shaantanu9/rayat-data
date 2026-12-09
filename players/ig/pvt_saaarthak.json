@@ -1,0 +1,35 @@
+{
+ "schema": "village.player/1",
+ "id": "ig:pvt_saaarthak",
+ "login": "pvt_saaarthak",
+ "joined": "2026-12-09",
+ "net": "ig",
+ "approvedBy": "shaantanu9",
+ "plot": {
+  "u": -8.85,
+  "w": 124.63,
+  "rot": 2.753,
+  "n": 2137
+ },
+ "job": "farmer",
+ "coins": 0,
+ "xp": 0,
+ "rank": 0,
+ "houseLevel": 0,
+ "toolLevel": 0,
+ "costume": {
+  "outfit": "kurta",
+  "top": "#efe6d2",
+  "lower": "#efe6d2",
+  "head": "none",
+  "headColor": "#9c2f2a",
+  "shawl": true
+ },
+ "wonDays": 0,
+ "streak": 1,
+ "best": 1,
+ "lastDay": "2026-12-09",
+ "savedAt": "2026-12-09T04:33:13.407Z",
+ "points": 10,
+ "state": "alive"
+}
