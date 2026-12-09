@@ -12,9 +12,9 @@
   "n": 2143
  },
  "job": "smith",
- "coins": 46,
- "xp": 28,
- "rank": 0,
+ "coins": 146,
+ "xp": 54,
+ "rank": 1,
  "houseLevel": 1,
  "toolLevel": 0,
  "costume": {
@@ -32,6 +32,6 @@
  "lastDay": "2026-12-09",
  "state": "alive",
  "movedIn": true,
- "savedAt": "2026-12-09T08:37:51.606Z",
- "points": 138
+ "savedAt": "2026-12-09T08:38:52.261Z",
+ "points": 314
 }
