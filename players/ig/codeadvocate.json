@@ -12,8 +12,8 @@
   "n": 2138
  },
  "job": "woodcutter",
- "coins": 10,
- "xp": 2,
+ "coins": 25,
+ "xp": 12,
  "rank": 0,
  "houseLevel": 0,
  "toolLevel": 0,
@@ -25,13 +25,12 @@
   "headColor": "#9c2f2a",
   "shawl": true
  },
- "wonDays": 0,
+ "wonDays": 1,
  "streak": 1,
  "best": 1,
  "lastDay": "2026-12-09",
  "state": "alive",
- "savedAt": "2026-12-09T04:54:58.182Z",
  "movedIn": true,
- "points": 12,
- "verified": true
+ "savedAt": "2026-12-09T07:54:04.622Z",
+ "points": 42
 }
