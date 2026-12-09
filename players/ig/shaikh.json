@@ -12,8 +12,8 @@
   "n": 2143
  },
  "job": "smith",
- "coins": 153,
- "xp": 217.501,
+ "coins": 251,
+ "xp": 295,
  "rank": 2,
  "houseLevel": 3,
  "toolLevel": 0,
@@ -32,7 +32,7 @@
  "streak": 1,
  "best": 1,
  "lastDay": "2026-12-09",
- "pieces": 178.66733333333332,
+ "pieces": 229.00066666666666,
  "jobs": {
   "wk": "2026-12-07",
   "days": [],
@@ -88,6 +88,6 @@
  "state": "alive",
  "movedIn": true,
  "keyHash": "61d8e654f6b761a48b0ffeba8c8cd222e99cfd7412a9e951c2f467adf7e6f61f",
- "savedAt": "2026-12-09T10:32:56.424Z",
- "points": 848
+ "savedAt": "2026-12-09T10:33:57.424Z",
+ "points": 925
 }
