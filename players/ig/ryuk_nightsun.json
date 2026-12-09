@@ -1,0 +1,54 @@
+{
+ "schema": "village.player/1",
+ "id": "ig:ryuk_nightsun",
+ "login": "ryuk_nightsun",
+ "joined": "2026-12-09",
+ "net": "ig",
+ "approvedBy": "joined",
+ "plot": {
+  "u": -121.85,
+  "w": 28.92,
+  "rot": 2.763,
+  "n": 2148
+ },
+ "job": "smith",
+ "coins": 0,
+ "xp": 0,
+ "rank": 0,
+ "houseLevel": 0,
+ "toolLevel": 0,
+ "workLevel": 0,
+ "horseLevel": 0,
+ "costume": {
+  "outfit": "nauvari",
+  "top": "#efe6d2",
+  "lower": "#9c2f2a",
+  "head": "none",
+  "headColor": "#9c2f2a",
+  "shawl": false,
+  "craft": "smith"
+ },
+ "wonDays": 0,
+ "streak": 1,
+ "best": 1,
+ "lastDay": "2026-12-09",
+ "pieces": 0,
+ "jobs": {
+  "wk": "2026-12-07",
+  "days": [],
+  "day": null,
+  "done": []
+ },
+ "rewards": [],
+ "week": {
+  "wk": "2026-12-07",
+  "pts0": 0,
+  "pieces0": 0
+ },
+ "savedAt": "2026-12-09T13:30:17.907Z",
+ "points": 10,
+ "state": "alive",
+ "verified": false,
+ "claimed": true,
+ "keyHash": "6db38afaf9272d4db2e03c105b56a5d46c05f7d39f1d76ba13a30b5ab49d6626"
+}
