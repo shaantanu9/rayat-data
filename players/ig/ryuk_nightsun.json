@@ -12,8 +12,8 @@
   "n": 2148
  },
  "job": "smith",
- "coins": 0,
- "xp": 0,
+ "coins": 7,
+ "xp": 1,
  "rank": 0,
  "houseLevel": 0,
  "toolLevel": 0,
@@ -32,23 +32,56 @@
  "streak": 1,
  "best": 1,
  "lastDay": "2026-12-09",
- "pieces": 0,
+ "pieces": 1,
  "jobs": {
   "wk": "2026-12-07",
   "days": [],
-  "day": null,
+  "day": "2026-12-09",
   "done": []
  },
- "rewards": [],
+ "rewards": [
+  "first-piece"
+ ],
+ "trail": [
+  -9,
+  -38,
+  -14,
+  -26,
+  -32,
+  -21,
+  -37,
+  -26,
+  -37,
+  -28,
+  -35,
+  -38,
+  -8,
+  -28,
+  8,
+  -12,
+  -15,
+  -37,
+  -1,
+  -38,
+  0,
+  -11,
+  11,
+  -9,
+  35,
+  -20,
+  44,
+  -21
+ ],
  "week": {
   "wk": "2026-12-07",
   "pts0": 0,
   "pieces0": 0
  },
- "savedAt": "2026-12-09T13:30:17.907Z",
- "points": 10,
  "state": "alive",
  "verified": false,
  "claimed": true,
- "keyHash": "6db38afaf9272d4db2e03c105b56a5d46c05f7d39f1d76ba13a30b5ab49d6626"
+ "keyHash": "6db38afaf9272d4db2e03c105b56a5d46c05f7d39f1d76ba13a30b5ab49d6626",
+ "savedAt": "2026-12-09T13:31:16.778Z",
+ "movedIn": true,
+ "points": 11
 }
