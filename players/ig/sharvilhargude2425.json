@@ -12,8 +12,8 @@
   "n": 2145
  },
  "job": "woodcutter",
- "coins": 0,
- "xp": 0,
+ "coins": 10,
+ "xp": 2,
  "rank": 0,
  "houseLevel": 0,
  "toolLevel": 0,
@@ -32,23 +32,52 @@
  "streak": 1,
  "best": 1,
  "lastDay": "2026-12-09",
- "pieces": 0,
+ "pieces": 1,
  "jobs": {
   "wk": "2026-12-07",
   "days": [],
-  "day": null,
+  "day": "2026-12-09",
   "done": []
  },
- "rewards": [],
+ "rewards": [
+  "first-piece"
+ ],
+ "trail": [
+  -9,
+  -38,
+  -16,
+  -46,
+  -1,
+  -36,
+  -17,
+  -2,
+  -71,
+  -9,
+  -123,
+  -20,
+  -168,
+  -27,
+  -187,
+  -32,
+  -202,
+  -36,
+  -188,
+  -31,
+  -140,
+  -21,
+  -87,
+  -12
+ ],
  "week": {
   "wk": "2026-12-07",
   "pts0": 0,
   "pieces0": 0
  },
- "savedAt": "2026-12-09T09:36:48.359Z",
- "points": 10,
  "state": "alive",
  "verified": false,
  "claimed": true,
- "keyHash": "281c3e431637a5981b172b220dabfba2a2146ad960841c142ae49ded185afbb8"
+ "keyHash": "281c3e431637a5981b172b220dabfba2a2146ad960841c142ae49ded185afbb8",
+ "savedAt": "2026-12-09T09:37:26.747Z",
+ "movedIn": true,
+ "points": 12
 }
