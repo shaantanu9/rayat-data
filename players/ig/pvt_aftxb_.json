@@ -1,0 +1,29 @@
+{
+ "schema": "village.player/1",
+ "id": "ig:pvt_aftxb_",
+ "login": "pvt_aftxb_",
+ "joined": "2026-12-09",
+ "net": "ig",
+ "approvedBy": "shaantanu9",
+ "plot": {
+  "u": 59.48,
+  "w": 110.03,
+  "rot": -2.723,
+  "n": 2142
+ },
+ "job": "smith",
+ "coins": 0,
+ "xp": 0,
+ "rank": 0,
+ "houseLevel": 0,
+ "toolLevel": 0,
+ "costume": null,
+ "wonDays": 0,
+ "streak": 1,
+ "best": 1,
+ "lastDay": "2026-12-09",
+ "savedAt": "2026-12-09T08:04:40.578Z",
+ "points": 10,
+ "state": "alive",
+ "verified": true
+}
