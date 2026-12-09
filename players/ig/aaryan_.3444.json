@@ -12,8 +12,8 @@
   "n": 2136
  },
  "job": "farmer",
- "coins": 5,
- "xp": 180,
+ "coins": 1,
+ "xp": 299.8085,
  "rank": 2,
  "houseLevel": 2,
  "toolLevel": 0,
@@ -31,6 +31,6 @@
  "lastDay": "2026-12-09",
  "state": "alive",
  "movedIn": true,
- "savedAt": "2026-12-09T05:23:47.446Z",
- "points": 710
+ "savedAt": "2026-12-09T05:26:07.063Z",
+ "points": 830
 }
