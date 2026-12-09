@@ -1,0 +1,20 @@
+{
+ "schema": "village.request/1",
+ "net": "ig",
+ "handle": "pvt_aftxb_",
+ "job": "woodcutter",
+ "costume": {
+  "outfit": "kurta",
+  "top": "#6b4a2a",
+  "lower": "#d8cdb4",
+  "head": "pheta",
+  "headColor": "#9c2f2a",
+  "shawl": false,
+  "craft": "woodcutter"
+ },
+ "code": "6399",
+ "rid": "402902d3fba43481bd",
+ "photoOk": false,
+ "state": "pending",
+ "at": "2026-12-09T08:12:13.284Z"
+}
