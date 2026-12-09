@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
     paths: ['players/**']
+  schedule:
+    - cron: '35 18 * * 0'          # Monday 00:05 in India: a new week starts, ranks.json resets even if nobody has saved yet
   workflow_dispatch:
 concurrency:
   group: village-index
@@ -19,10 +21,10 @@ jobs:
       - run: node scripts/build-village.mjs
       - name: commit if changed
         run: |
-          git add -N memorial.json 2>/dev/null; git diff --quiet village.json memorial.json && exit 0
+          git add -N memorial.json ranks.json 2>/dev/null; git diff --quiet village.json memorial.json ranks.json && exit 0
           git config user.name "village-index[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add village.json memorial.json
+          git add village.json memorial.json ranks.json
           git commit -m "index: village.json ($(jq .count village.json) players)"
           for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 3; done
           exit 1
