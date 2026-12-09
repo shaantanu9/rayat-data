@@ -12,7 +12,7 @@
   "n": 2138
  },
  "job": "woodcutter",
- "coins": 40,
+ "coins": 5,
  "xp": 22,
  "rank": 0,
  "houseLevel": 0,
@@ -21,11 +21,12 @@
  "horseLevel": 2,
  "costume": {
   "outfit": "kurta",
-  "top": "#e2d6bb",
-  "lower": "#f4efe4",
+  "top": "#6b4a2a",
+  "lower": "#d8cdb4",
   "head": "pheta",
   "headColor": "#9c2f2a",
-  "shawl": true
+  "shawl": false,
+  "craft": "woodcutter"
  },
  "wonDays": 1,
  "streak": 1,
@@ -47,6 +48,6 @@
  "state": "alive",
  "movedIn": true,
  "keyHash": "d1a210a36c346b10339aed93f6b3db294beeecd430fce2549f4ce560fc5a35d9",
- "savedAt": "2026-12-09T10:38:29.416Z",
+ "savedAt": "2026-12-09T10:40:06.171Z",
  "points": 52
 }
