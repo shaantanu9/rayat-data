@@ -1,0 +1,17 @@
+{
+ "schema": "village.request/1",
+ "net": "ig",
+ "handle": "codeadvocate",
+ "job": "smith",
+ "costume": {
+  "outfit": "kurta",
+  "top": "#3e6b3a",
+  "head": "pheta",
+  "shawl": false
+ },
+ "code": "3440",
+ "rid": "55486370891d1b7aa5",
+ "photoOk": false,
+ "state": "pending",
+ "at": "2026-12-09T05:46:08.501Z"
+}
