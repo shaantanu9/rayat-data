@@ -1,0 +1,19 @@
+{
+ "schema": "village.request/1",
+ "net": "ig",
+ "handle": "pvt_saaarthak",
+ "job": "farmer",
+ "costume": {
+  "outfit": "kurta",
+  "top": "#efe6d2",
+  "lower": "#efe6d2",
+  "head": "none",
+  "headColor": "#9c2f2a",
+  "shawl": true
+ },
+ "code": "2628",
+ "rid": "0f485db33b0c1cdc0a",
+ "photoOk": false,
+ "state": "pending",
+ "at": "2026-12-09T02:56:52.072Z"
+}
