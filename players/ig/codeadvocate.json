@@ -32,14 +32,16 @@
  "streak": 1,
  "best": 1,
  "lastDay": "2026-12-09",
- "pieces": 11,
+ "pieces": 12,
  "jobs": {
   "wk": "2026-12-07",
   "days": [],
   "day": "2026-12-09",
   "done": []
  },
- "rewards": [],
+ "rewards": [
+  "first-piece"
+ ],
  "week": {
   "wk": "2026-12-07",
   "pts0": 42,
@@ -48,6 +50,6 @@
  "state": "alive",
  "movedIn": true,
  "keyHash": "d1a210a36c346b10339aed93f6b3db294beeecd430fce2549f4ce560fc5a35d9",
- "savedAt": "2026-12-09T10:40:06.171Z",
+ "savedAt": "2026-12-09T10:42:52.687Z",
  "points": 52
 }
