@@ -1,14 +1,22 @@
 {
  "schema": "village.mail/1",
  "id": "ig:sharvilhargude2425",
- "n": 1,
- "visits": 0,
+ "n": 2,
+ "visits": 1,
  "thanks": 0,
  "day": "2026-12-09",
  "today": [
-  "wave|ig:codeadvocate"
+  "wave|ig:codeadvocate",
+  "visit|ig:codeadvocate"
  ],
  "items": [
+  {
+   "n": 2,
+   "at": "2026-12-09T10:45:27.678Z",
+   "kind": "visit",
+   "from": "codeadvocate",
+   "fromNet": "ig"
+  },
   {
    "n": 1,
    "at": "2026-12-09T10:45:15.987Z",
