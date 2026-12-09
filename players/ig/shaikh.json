@@ -12,8 +12,8 @@
   "n": 2143
  },
  "job": "smith",
- "coins": 72,
- "xp": 56,
+ "coins": 127,
+ "xp": 66,
  "rank": 1,
  "houseLevel": 2,
  "toolLevel": 0,
@@ -26,12 +26,12 @@
   "shawl": false,
   "craft": "smith"
  },
- "wonDays": 0,
+ "wonDays": 1,
  "streak": 1,
  "best": 1,
  "lastDay": "2026-12-09",
  "state": "alive",
  "movedIn": true,
- "savedAt": "2026-12-09T08:39:59.696Z",
- "points": 416
+ "savedAt": "2026-12-09T08:42:14.169Z",
+ "points": 446
 }
