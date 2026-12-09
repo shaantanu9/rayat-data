@@ -32,5 +32,6 @@
  "state": "alive",
  "savedAt": "2026-12-09T04:54:58.182Z",
  "movedIn": true,
- "points": 12
+ "points": 12,
+ "verified": true
 }
