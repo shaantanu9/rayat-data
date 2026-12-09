@@ -13,10 +13,12 @@
  },
  "job": "smith",
  "coins": 127,
- "xp": 66,
+ "xp": 69,
  "rank": 1,
  "houseLevel": 2,
  "toolLevel": 0,
+ "workLevel": 0,
+ "horseLevel": 0,
  "costume": {
   "outfit": "nauvari",
   "top": "#5b2a6e",
@@ -30,8 +32,21 @@
  "streak": 1,
  "best": 1,
  "lastDay": "2026-12-09",
+ "pieces": 66,
+ "jobs": {
+  "wk": "2026-12-07",
+  "days": [],
+  "day": "2026-12-09",
+  "done": []
+ },
+ "rewards": [],
+ "week": {
+  "wk": "2026-12-07",
+  "pts0": 446,
+  "pieces0": 0
+ },
  "state": "alive",
  "movedIn": true,
- "savedAt": "2026-12-09T08:42:14.169Z",
- "points": 446
+ "savedAt": "2026-12-09T10:29:00.591Z",
+ "points": 449
 }
