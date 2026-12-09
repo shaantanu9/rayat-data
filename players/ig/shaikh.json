@@ -1,0 +1,37 @@
+{
+ "schema": "village.player/1",
+ "id": "ig:shaikh",
+ "login": "shaikh",
+ "joined": "2026-12-09",
+ "net": "ig",
+ "approvedBy": "joined",
+ "plot": {
+  "u": -118.21,
+  "w": -40.96,
+  "rot": 0.518,
+  "n": 2143
+ },
+ "job": "smith",
+ "coins": 0,
+ "xp": 0,
+ "rank": 0,
+ "houseLevel": 0,
+ "toolLevel": 0,
+ "costume": {
+  "outfit": "nauvari",
+  "top": "#5b2a6e",
+  "lower": "#2e3f6e",
+  "head": "kerchief",
+  "headColor": "#b8476a",
+  "shawl": false,
+  "craft": "smith"
+ },
+ "wonDays": 0,
+ "streak": 1,
+ "best": 1,
+ "lastDay": "2026-12-09",
+ "savedAt": "2026-12-09T08:36:31.776Z",
+ "points": 10,
+ "state": "alive",
+ "verified": false
+}
