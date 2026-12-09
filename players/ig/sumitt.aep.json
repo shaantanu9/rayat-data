@@ -1,0 +1,54 @@
+{
+ "schema": "village.player/1",
+ "id": "ig:sumitt.aep",
+ "login": "sumitt.aep",
+ "joined": "2026-12-09",
+ "net": "ig",
+ "approvedBy": "joined",
+ "plot": {
+  "u": -39.44,
+  "w": -118.8,
+  "rot": 1.009,
+  "n": 2146
+ },
+ "job": "fisher",
+ "coins": 0,
+ "xp": 0,
+ "rank": 0,
+ "houseLevel": 0,
+ "toolLevel": 0,
+ "workLevel": 0,
+ "horseLevel": 0,
+ "costume": {
+  "outfit": "kurta",
+  "top": "#1f6b6b",
+  "lower": "#9c2f2a",
+  "head": "pheta",
+  "headColor": "#c0392b",
+  "shawl": false,
+  "craft": "fisher"
+ },
+ "wonDays": 0,
+ "streak": 1,
+ "best": 1,
+ "lastDay": "2026-12-09",
+ "pieces": 0,
+ "jobs": {
+  "wk": "2026-12-07",
+  "days": [],
+  "day": null,
+  "done": []
+ },
+ "rewards": [],
+ "week": {
+  "wk": "2026-12-07",
+  "pts0": 0,
+  "pieces0": 0
+ },
+ "savedAt": "2026-12-09T12:59:05.293Z",
+ "points": 10,
+ "state": "alive",
+ "verified": false,
+ "claimed": true,
+ "keyHash": "1f6e3ff67d80a30d11de9e35fe7fc235af97c49aa717be4c6af813e88a122c06"
+}
