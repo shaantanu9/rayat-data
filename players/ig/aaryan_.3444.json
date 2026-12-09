@@ -1,0 +1,35 @@
+{
+ "schema": "village.player/1",
+ "id": "ig:aaryan_.3444",
+ "login": "aaryan_.3444",
+ "joined": "2026-12-09",
+ "net": "ig",
+ "approvedBy": "shaantanu9",
+ "plot": {
+  "u": 90.7,
+  "w": -85.9,
+  "rot": -1.66,
+  "n": 2136
+ },
+ "job": "farmer",
+ "coins": 0,
+ "xp": 0,
+ "rank": 0,
+ "houseLevel": 0,
+ "toolLevel": 0,
+ "costume": {
+  "outfit": "kurta",
+  "top": "#6b2430",
+  "lower": "#e2d6bb",
+  "head": "pheta",
+  "headColor": "#efe6d2",
+  "shawl": true
+ },
+ "wonDays": 0,
+ "streak": 1,
+ "best": 1,
+ "lastDay": "2026-12-09",
+ "savedAt": "2026-12-09T04:33:07.924Z",
+ "points": 10,
+ "state": "alive"
+}
