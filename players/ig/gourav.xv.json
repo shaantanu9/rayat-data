@@ -12,10 +12,10 @@
   "n": 2149
  },
  "job": "farmer",
- "coins": 17,
- "xp": 29,
- "rank": 0,
- "houseLevel": 1,
+ "coins": 40,
+ "xp": 88,
+ "rank": 1,
+ "houseLevel": 2,
  "toolLevel": 0,
  "workLevel": 0,
  "horseLevel": 0,
@@ -32,7 +32,7 @@
  "streak": 1,
  "best": 1,
  "lastDay": "2026-12-09",
- "pieces": 29,
+ "pieces": 80.801,
  "jobs": {
   "wk": "2026-12-07",
   "days": [],
@@ -97,6 +97,14 @@
   71,
   0,
   87,
+  -2,
+  82,
+  -1,
+  83,
+  -4,
+  97,
+  -3,
+  90,
   -2
  ],
  "week": {
@@ -109,6 +117,6 @@
  "verified": false,
  "claimed": true,
  "keyHash": "fe5c7bb98403cacd308b8a1c9554ee5d713761aaaca77daf0f6b5e536bf6b788",
- "savedAt": "2026-12-09T14:02:09.254Z",
- "points": 139
+ "savedAt": "2026-12-09T14:03:14.657Z",
+ "points": 448
 }
