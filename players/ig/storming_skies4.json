@@ -1,0 +1,54 @@
+{
+ "schema": "village.player/1",
+ "id": "ig:storming_skies4",
+ "login": "storming_skies4",
+ "joined": "2026-12-09",
+ "net": "ig",
+ "approvedBy": "joined",
+ "plot": {
+  "u": 109.36,
+  "w": 60.97,
+  "rot": -1.854,
+  "n": 2147
+ },
+ "job": "woodcutter",
+ "coins": 0,
+ "xp": 0,
+ "rank": 0,
+ "houseLevel": 0,
+ "toolLevel": 0,
+ "workLevel": 0,
+ "horseLevel": 0,
+ "costume": {
+  "outfit": "kurta",
+  "top": "#6b4a2a",
+  "lower": "#d8cdb4",
+  "head": "pheta",
+  "headColor": "#9c2f2a",
+  "shawl": false,
+  "craft": "woodcutter"
+ },
+ "wonDays": 0,
+ "streak": 1,
+ "best": 1,
+ "lastDay": "2026-12-09",
+ "pieces": 0,
+ "jobs": {
+  "wk": "2026-12-07",
+  "days": [],
+  "day": null,
+  "done": []
+ },
+ "rewards": [],
+ "week": {
+  "wk": "2026-12-07",
+  "pts0": 0,
+  "pieces0": 0
+ },
+ "savedAt": "2026-12-09T13:10:00.218Z",
+ "points": 10,
+ "state": "alive",
+ "verified": false,
+ "claimed": true,
+ "keyHash": "712177f500b8273160fe7bb5f050bf770f093c1904fd6c6b5cc8d1c6fd7558d5"
+}
