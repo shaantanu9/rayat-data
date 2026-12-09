@@ -12,10 +12,10 @@
   "n": 2143
  },
  "job": "smith",
- "coins": 7,
- "xp": 1,
+ "coins": 46,
+ "xp": 28,
  "rank": 0,
- "houseLevel": 0,
+ "houseLevel": 1,
  "toolLevel": 0,
  "costume": {
   "outfit": "nauvari",
@@ -31,7 +31,7 @@
  "best": 1,
  "lastDay": "2026-12-09",
  "state": "alive",
- "savedAt": "2026-12-09T08:36:51.079Z",
  "movedIn": true,
- "points": 11
+ "savedAt": "2026-12-09T08:37:51.606Z",
+ "points": 138
 }
