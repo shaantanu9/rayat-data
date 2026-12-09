@@ -1,0 +1,36 @@
+{
+ "schema": "village.player/1",
+ "id": "ig:codeadvocate",
+ "login": "codeadvocate",
+ "joined": "2026-12-09",
+ "net": "ig",
+ "approvedBy": "joined",
+ "plot": {
+  "u": -77.68,
+  "w": -97.9,
+  "rot": 1.429,
+  "n": 2138
+ },
+ "job": "woodcutter",
+ "coins": 0,
+ "xp": 0,
+ "rank": 0,
+ "houseLevel": 0,
+ "toolLevel": 0,
+ "costume": {
+  "outfit": "kurta",
+  "top": "#e2d6bb",
+  "lower": "#f4efe4",
+  "head": "pheta",
+  "headColor": "#9c2f2a",
+  "shawl": true
+ },
+ "wonDays": 0,
+ "streak": 1,
+ "best": 1,
+ "lastDay": "2026-12-09",
+ "savedAt": "2026-12-09T04:52:59.496Z",
+ "points": 10,
+ "state": "alive",
+ "verified": false
+}
