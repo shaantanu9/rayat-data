@@ -1,0 +1,37 @@
+{
+ "schema": "village.player/1",
+ "id": "ig:perf30582",
+ "login": "perf30582",
+ "joined": "2026-12-09",
+ "net": "ig",
+ "approvedBy": "joined",
+ "plot": {
+  "u": -104.36,
+  "w": 68.85,
+  "rot": 3.017,
+  "n": 2140
+ },
+ "job": "woodcutter",
+ "coins": 0,
+ "xp": 0,
+ "rank": 0,
+ "houseLevel": 0,
+ "toolLevel": 0,
+ "costume": {
+  "outfit": "kurta",
+  "top": "#6b4a2a",
+  "lower": "#d8cdb4",
+  "head": "pheta",
+  "headColor": "#9c2f2a",
+  "shawl": false,
+  "craft": "woodcutter"
+ },
+ "wonDays": 0,
+ "streak": 1,
+ "best": 1,
+ "lastDay": "2026-12-09",
+ "savedAt": "2026-12-09T07:17:15.582Z",
+ "points": 10,
+ "state": "alive",
+ "verified": false
+}
