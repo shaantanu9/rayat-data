@@ -14,6 +14,8 @@
  "code": "2628",
  "rid": "0f485db33b0c1cdc0a",
  "photoOk": false,
- "state": "pending",
- "at": "2026-12-09T02:56:52.072Z"
+ "state": "approved",
+ "at": "2026-12-09T02:56:52.072Z",
+ "decidedAt": "2026-12-09T04:33:17.985Z",
+ "by": "shaantanu9"
 }
