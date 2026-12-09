@@ -1,0 +1,54 @@
+{
+ "schema": "village.player/1",
+ "id": "ig:sharvilhargude2425",
+ "login": "sharvilhargude2425",
+ "joined": "2026-12-09",
+ "net": "ig",
+ "approvedBy": "joined",
+ "plot": {
+  "u": -51.16,
+  "w": 114.22,
+  "rot": 2.749,
+  "n": 2145
+ },
+ "job": "woodcutter",
+ "coins": 0,
+ "xp": 0,
+ "rank": 0,
+ "houseLevel": 0,
+ "toolLevel": 0,
+ "workLevel": 0,
+ "horseLevel": 0,
+ "costume": {
+  "outfit": "kurta",
+  "top": "#6b4a2a",
+  "lower": "#d8cdb4",
+  "head": "pheta",
+  "headColor": "#9c2f2a",
+  "shawl": false,
+  "craft": "woodcutter"
+ },
+ "wonDays": 0,
+ "streak": 1,
+ "best": 1,
+ "lastDay": "2026-12-09",
+ "pieces": 0,
+ "jobs": {
+  "wk": "2026-12-07",
+  "days": [],
+  "day": null,
+  "done": []
+ },
+ "rewards": [],
+ "week": {
+  "wk": "2026-12-07",
+  "pts0": 0,
+  "pieces0": 0
+ },
+ "savedAt": "2026-12-09T09:36:48.359Z",
+ "points": 10,
+ "state": "alive",
+ "verified": false,
+ "claimed": true,
+ "keyHash": "281c3e431637a5981b172b220dabfba2a2146ad960841c142ae49ded185afbb8"
+}
