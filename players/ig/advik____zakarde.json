@@ -1,0 +1,45 @@
+{
+ "schema": "village.player/1",
+ "id": "ig:advik____zakarde",
+ "login": "advik____zakarde",
+ "joined": "2026-12-10",
+ "net": "ig",
+ "approvedBy": "shaantanu9",
+ "plot": {
+  "u": 44.47,
+  "w": 117.48,
+  "rot": -2.928,
+  "n": 2163
+ },
+ "job": "baker",
+ "coins": 0,
+ "xp": 0,
+ "rank": 0,
+ "houseLevel": 0,
+ "toolLevel": 0,
+ "workLevel": 0,
+ "horseLevel": 0,
+ "costume": null,
+ "wonDays": 0,
+ "streak": 1,
+ "best": 1,
+ "lastDay": "2026-12-10",
+ "pieces": 0,
+ "jobs": {
+  "wk": "2026-12-07",
+  "days": [],
+  "day": null,
+  "done": []
+ },
+ "rewards": [],
+ "week": {
+  "wk": "2026-12-07",
+  "pts0": 0,
+  "pieces0": 0
+ },
+ "savedAt": "2026-12-10T05:40:36.617Z",
+ "points": 10,
+ "state": "alive",
+ "verified": true,
+ "claimed": false
+}
