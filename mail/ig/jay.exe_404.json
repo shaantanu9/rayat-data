@@ -1,0 +1,20 @@
+{
+ "schema": "village.mail/1",
+ "id": "ig:jay.exe_404",
+ "n": 1,
+ "visits": 0,
+ "thanks": 0,
+ "day": "2026-12-10",
+ "today": [
+  "wave|ig:codeadvocate"
+ ],
+ "items": [
+  {
+   "n": 1,
+   "at": "2026-12-10T12:00:08.301Z",
+   "kind": "wave",
+   "from": "codeadvocate",
+   "fromNet": "ig"
+  }
+ ]
+}
