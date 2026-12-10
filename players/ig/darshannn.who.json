@@ -1,0 +1,45 @@
+{
+ "schema": "village.player/1",
+ "id": "ig:darshannn.who",
+ "login": "darshannn.who",
+ "joined": "2026-12-10",
+ "net": "ig",
+ "approvedBy": "shaantanu9",
+ "plot": {
+  "u": -87.38,
+  "w": 89.89,
+  "rot": 2.286,
+  "n": 2153
+ },
+ "job": "farmer",
+ "coins": 0,
+ "xp": 0,
+ "rank": 0,
+ "houseLevel": 0,
+ "toolLevel": 0,
+ "workLevel": 0,
+ "horseLevel": 0,
+ "costume": null,
+ "wonDays": 0,
+ "streak": 1,
+ "best": 1,
+ "lastDay": "2026-12-10",
+ "pieces": 0,
+ "jobs": {
+  "wk": "2026-12-07",
+  "days": [],
+  "day": null,
+  "done": []
+ },
+ "rewards": [],
+ "week": {
+  "wk": "2026-12-07",
+  "pts0": 0,
+  "pieces0": 0
+ },
+ "savedAt": "2026-12-10T05:39:52.366Z",
+ "points": 10,
+ "state": "alive",
+ "verified": true,
+ "claimed": false
+}
