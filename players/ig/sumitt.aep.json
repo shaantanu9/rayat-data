@@ -39,11 +39,7 @@
    "2026-12-10"
   ],
   "day": "2026-12-10",
-  "done": [
-   "pieces",
-   "coins",
-   "visits"
-  ]
+  "done": []
  },
  "rewards": [
   "first-piece",
@@ -141,8 +137,8 @@
  "movedIn": true,
  "verified": false,
  "claimed": true,
+ "claimedAt": "2026-12-10T11:11:30.115Z",
  "keyHash": "1f6e3ff67d80a30d11de9e35fe7fc235af97c49aa717be4c6af813e88a122c06",
- "savedAt": "2026-12-10T11:10:11.867Z",
- "points": 757,
- "claimedAt": "2026-12-10T11:11:30.115Z"
+ "savedAt": "2026-12-10T11:11:34.239Z",
+ "points": 757
 }
