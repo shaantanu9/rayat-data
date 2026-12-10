@@ -12,11 +12,11 @@
   "n": 2146
  },
  "job": "fisher",
- "coins": 201,
+ "coins": 233,
  "xp": 170,
  "rank": 2,
  "houseLevel": 3,
- "toolLevel": 0,
+ "toolLevel": 1,
  "workLevel": 0,
  "horseLevel": 0,
  "costume": {
@@ -120,6 +120,6 @@
  "claimed": true,
  "claimedAt": "2026-12-10T11:11:30.115Z",
  "keyHash": "1f6e3ff67d80a30d11de9e35fe7fc235af97c49aa717be4c6af813e88a122c06",
- "savedAt": "2026-12-10T11:14:36.517Z",
+ "savedAt": "2026-12-10T11:15:37.392Z",
  "points": 810
 }
