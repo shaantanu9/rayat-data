@@ -1,0 +1,45 @@
+{
+ "schema": "village.player/1",
+ "id": "ig:__.sahilllllllllllllll._.95",
+ "login": "__.sahilllllllllllllll._.95",
+ "joined": "2026-12-10",
+ "net": "ig",
+ "approvedBy": "shaantanu9",
+ "plot": {
+  "u": 46.55,
+  "w": -116.65,
+  "rot": -1.118,
+  "n": 2162
+ },
+ "job": "farmer",
+ "coins": 0,
+ "xp": 0,
+ "rank": 0,
+ "houseLevel": 0,
+ "toolLevel": 0,
+ "workLevel": 0,
+ "horseLevel": 0,
+ "costume": null,
+ "wonDays": 0,
+ "streak": 1,
+ "best": 1,
+ "lastDay": "2026-12-10",
+ "pieces": 0,
+ "jobs": {
+  "wk": "2026-12-07",
+  "days": [],
+  "day": null,
+  "done": []
+ },
+ "rewards": [],
+ "week": {
+  "wk": "2026-12-07",
+  "pts0": 0,
+  "pieces0": 0
+ },
+ "savedAt": "2026-12-10T05:40:26.336Z",
+ "points": 10,
+ "state": "alive",
+ "verified": true,
+ "claimed": false
+}
