@@ -12,10 +12,10 @@
   "n": 2146
  },
  "job": "fisher",
- "coins": 181,
+ "coins": 96,
  "xp": 137,
  "rank": 2,
- "houseLevel": 2,
+ "houseLevel": 3,
  "toolLevel": 0,
  "workLevel": 0,
  "horseLevel": 0,
@@ -35,11 +35,14 @@
  "pieces": 127,
  "jobs": {
   "wk": "2026-12-07",
-  "days": [],
+  "days": [
+   "2026-12-10"
+  ],
   "day": "2026-12-10",
   "done": [
    "pieces",
-   "coins"
+   "coins",
+   "visits"
   ]
  },
  "rewards": [
@@ -47,7 +50,9 @@
   "job:2026-12-09:pieces",
   "joined",
   "job:2026-12-10:pieces",
-  "job:2026-12-10:coins"
+  "job:2026-12-10:coins",
+  "job:2026-12-10:visits",
+  "daily:2026-12-10"
  ],
  "trail": [
   -9,
@@ -103,7 +108,29 @@
   67,
   90,
   87,
-  78
+  78,
+  88,
+  75,
+  93,
+  60,
+  122,
+  41,
+  148,
+  19,
+  166,
+  -5,
+  193,
+  -24,
+  211,
+  -3,
+  209,
+  32,
+  207,
+  50,
+  205,
+  85,
+  215,
+  118
  ],
  "week": {
   "wk": "2026-12-07",
@@ -115,6 +142,6 @@
  "verified": false,
  "claimed": true,
  "keyHash": "1f6e3ff67d80a30d11de9e35fe7fc235af97c49aa717be4c6af813e88a122c06",
- "savedAt": "2026-12-10T11:09:10.977Z",
- "points": 657
+ "savedAt": "2026-12-10T11:10:11.867Z",
+ "points": 757
 }
