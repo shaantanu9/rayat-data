@@ -41,5 +41,7 @@
  "points": 10,
  "state": "alive",
  "verified": true,
- "claimed": false
+ "claimed": false,
+ "claimHash": "79c6820946d372f96065dafd540352ae333e2030298f8419a6ebaa623273cbc0",
+ "claimExp": 1798090885897
 }
