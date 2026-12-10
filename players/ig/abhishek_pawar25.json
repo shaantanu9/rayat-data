@@ -1,0 +1,45 @@
+{
+ "schema": "village.player/1",
+ "id": "ig:abhishek_pawar25",
+ "login": "abhishek_pawar25",
+ "joined": "2026-12-10",
+ "net": "ig",
+ "approvedBy": "shaantanu9",
+ "plot": {
+  "u": -64.21,
+  "w": -107.85,
+  "rot": 1.358,
+  "n": 2159
+ },
+ "job": "woodcutter",
+ "coins": 0,
+ "xp": 0,
+ "rank": 0,
+ "houseLevel": 0,
+ "toolLevel": 0,
+ "workLevel": 0,
+ "horseLevel": 0,
+ "costume": null,
+ "wonDays": 0,
+ "streak": 1,
+ "best": 1,
+ "lastDay": "2026-12-10",
+ "pieces": 0,
+ "jobs": {
+  "wk": "2026-12-07",
+  "days": [],
+  "day": null,
+  "done": []
+ },
+ "rewards": [],
+ "week": {
+  "wk": "2026-12-07",
+  "pts0": 0,
+  "pieces0": 0
+ },
+ "savedAt": "2026-12-10T05:40:07.326Z",
+ "points": 10,
+ "state": "alive",
+ "verified": true,
+ "claimed": false
+}
