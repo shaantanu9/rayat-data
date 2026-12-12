@@ -1,0 +1,54 @@
+{
+ "schema": "village.player/1",
+ "id": "ig:omkhedekar",
+ "login": "omkhedekar",
+ "joined": "2026-12-12",
+ "net": "ig",
+ "approvedBy": "joined",
+ "plot": {
+  "u": 100.69,
+  "w": 75.33,
+  "rot": -2.05,
+  "n": 2168
+ },
+ "job": "woodcutter",
+ "coins": 0,
+ "xp": 0,
+ "rank": 0,
+ "houseLevel": 0,
+ "toolLevel": 0,
+ "workLevel": 0,
+ "horseLevel": 0,
+ "costume": {
+  "outfit": "nauvari",
+  "top": "#6b2430",
+  "lower": "#3e6b3a",
+  "head": "none",
+  "headColor": "#d49a2a",
+  "shawl": false,
+  "craft": "woodcutter"
+ },
+ "wonDays": 0,
+ "streak": 1,
+ "best": 1,
+ "lastDay": "2026-12-12",
+ "pieces": 0,
+ "jobs": {
+  "wk": "2026-12-07",
+  "days": [],
+  "day": null,
+  "done": []
+ },
+ "rewards": [],
+ "week": {
+  "wk": "2026-12-07",
+  "pts0": 0,
+  "pieces0": 0
+ },
+ "savedAt": "2026-12-12T09:26:24.354Z",
+ "points": 10,
+ "state": "alive",
+ "verified": false,
+ "claimed": true,
+ "keyHash": "bd35f7be92eae66ea6fd36277dc817985e8a5f6515536c4bf02a976e1943171b"
+}
